@@ -146,15 +146,6 @@ nav a{
 }
 
 
-.row{
-
-    display:grid;
-    grid-template-columns: 2fr 1fr 1fr 150px;
-    align-items:center;
-    padding:18px;
-    border-bottom:1px solid #eee;
-
-}
 
 
 .status{
@@ -188,13 +179,7 @@ nav a{
 
 }
 
-.row button{
 
-    background:white;
-    border:1px solid #022e60;
-    padding:8px 15px;
-    border-radius:5px;
-}
 .document-table{
     border: 1px solid #d8d8d9;
     border-radius: 10px;
