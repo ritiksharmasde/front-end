@@ -1,0 +1,230 @@
+*{
+    box-sizing:border-box;
+    font-family: "Times New Roman", Times, serif;
+}
+
+
+
+body{
+    margin:0;
+    background:#f6f5f4;
+    color:#30495a;
+}
+
+
+.dashboard{
+    display:flex;
+    height:100vh;
+}
+
+
+
+.sidebar{
+
+    width:300px;
+    background:white;
+    border-right:1px solid #ddd;
+    padding:25px;
+}
+
+
+.logo{
+    color:#163f50;
+    margin-bottom:30px;
+}
+
+
+.profile{
+
+    display:flex;
+    gap:10px;
+    border:1px solid #ddd;
+    padding:10px;
+    border-radius:5px;
+
+}
+
+
+.avatar{
+
+    background:#032836;
+    color:white;
+    padding:10px;
+}
+
+
+.profile small{
+    display:block;
+    color:#777;
+}
+
+
+
+nav{
+    margin-top:30px;
+}
+
+
+nav a{
+
+    display:block;
+    padding:14px;
+    color:#53677c;
+    margin-bottom:5px;
+}
+
+
+.active{
+
+    background:#caff9c;
+    border-radius:5px;
+
+}
+
+
+
+.help-box{
+
+    position:absolute;
+    bottom:30px;
+    width:200px;
+}
+
+
+.help-box button{
+
+    background:#164252;
+    color:white;
+    border:0;
+    padding:10px;
+    border-radius:4px;
+
+}
+
+
+
+.content{
+
+    flex:1;
+    padding:25px 55px;
+
+}
+
+
+
+
+
+.document span{
+
+    color:#aaa;
+}
+
+
+
+.top{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+
+.top input{
+
+    width:220px;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:5px;
+
+}
+
+
+
+
+
+.table{
+
+    background:white;
+    border:1px solid #ddd;
+    border-radius:8px;
+    overflow:hidden;
+    margin-top:20px;
+
+}
+
+
+.row{
+
+    display:grid;
+    grid-template-columns: 2fr 1fr 1fr 150px;
+    align-items:center;
+    padding:18px;
+    border-bottom:1px solid #eee;
+
+}
+
+
+.status{
+
+    padding:5px 12px;
+    border-radius:20px;
+    width:max-content;
+    font-size:13px;
+
+}
+
+
+.sign{
+
+    background:#416f80;
+    color:white;
+
+}
+
+
+.pending{
+
+    background:#e9edf2;
+
+}
+
+
+.complete{
+
+    background:#bdf59c;
+
+}
+
+.row button{
+
+    background:white;
+    border:1px solid #022e60;
+    padding:8px 15px;
+    border-radius:5px;
+}
+.document-table{
+    border: 1px solid #d8d8d9;
+    border-radius: 10px;
+    /* line-height: 3px; */
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    ;
+}
+.document-table th,
+.document-table td {
+    text-align: left;
+    padding: 16px;
+    border-bottom: 1px solid #ddd;
+}
+.btn{
+    background:#ffffff;
+    color:rgb(150, 154, 184);
+    border: 0.01mm  solid #022e60;
+    padding:7px;
+    border-radius:4px;
+}
+.document-table td{
+    color: #405fa2;
+}
