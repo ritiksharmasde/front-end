@@ -1,128 +1,340 @@
-<!doctype html>
-<html>
-    <head>
-        <link rel="stylesheet" href="styles.css" />
-    </head>
+<!DOCTYPE html>
+<html lang="en">
 
-    <body>
-        <div class="dashboard">
-            <div class="sidebar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Documents</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+
+            <div>
                 <h1 class="logo">
-                    <img src="./Union.jpg" alt="Neptune Logo" />
+                    <img src="./assests/neptune_logo.jpg" alt="Neptune Logo">
                 </h1>
 
                 <div class="profile">
+
                     <div class="avatar">
-                        <img src="./Group 79.png" alt="User Avatar" width="30" />
+                        <img src="./assests/logo.png" alt="User Avatar">
                     </div>
-                    <div>
-                        <b>Jessica Thompson</b>
-                        <small>Primary User</small>
-                    </div>
+
+                    <span class="profile-info">
+                        <b style="color: #000; font-size: 15px;">Jessica Thompson</b>
+                        <small style="font-size: 10px;">Primary User</small>
+                    </span>
+
+                    <img class="arrow" src="./assests/down_arrow.jpg" alt="Open profile menu">
+
                 </div>
 
                 <nav>
-                    <a>⌂ Home</a>
-                    <a class="active">▣ Documents</a>
-                    <a>◯ Chat with Neptune</a>
-                    <a>? Help</a>
-                    <a>⚙ Settings</a>
+
+                    <a href="#">
+                        <img src="./assests/home.png" alt="">
+                        Home
+                    </a>
+
+                    <a href="#" class="active">
+                        <img src="./assests/file.svg" alt="">
+                        Documents
+                    </a>
+
+                    <a href="#">
+                        <img src="./assests/message.png" alt="">
+                        Chat with Neptune
+                    </a>
+
+                    <a href="#">
+                        <img src="./assests/help.jpg" alt="">
+                        Help
+                    </a>
+
+                    <a href="#">
+                        <img src="./assests/settings.jpg" alt="">
+                        Settings
+                    </a>
+
                 </nav>
-
-                <div class="help-box">
-                    <h2>☎</h2>
-                    <h3>Having trouble?</h3>
-                    <p>Feel free to contact us and we will always help you through the process.</p>
-
-                    <button>Contact us</button>
-                </div>
             </div>
 
-            <main class="content">
-                <div class="document">Home　›　<span>Documents</span></div>
+            <div class="help-box">
 
-                <div class="top">
-                    <h1>My Documents</h1>
-                    <input placeholder="Search documents" />
+                <h2>
+                    <img src="./assests/phone.jpg" alt="Contact support">
+                </h2>
+
+                <h3>Having trouble?</h3>
+
+                <p>
+                    Feel free to contact us and we will always help you
+                    through the process.
+                </p>
+
+                <button>Contact us</button>
+
+            </div>
+
+        </aside>
+
+        <main class="content">
+
+            <div class="document">
+               <span><a  class="document-home-link" href="https://algomaster.io/learn/system-design/top-30-system-design-concepts" >Home</a></span>
+                <span class="breadcrumb-arrow">
+                    <img src="./assests/arrow.svg" alt="">
+                </span>
+                <span><a class="documents-link" href="https://algomaster.io/learn/system-design/top-30-system-design-concepts">Documents</a></span>
+            </div>
+
+            <div class="top">
+
+                <h1 style="font-family: 'Zin Display'; color: black; font-weight: 80;">My Documents</h1>
+                <div class="search-box">
+                    <input type="text" placeholder="Search documents">
+
+                    <img src="./assests/search_icon.jpg" alt="Search">
                 </div>
 
+            </div>
+
+
+            <div class="table-container">
+
                 <table class="document-table">
+
                     <thead>
                         <tr>
+
                             <th>
-                                <input type="checkbox" />
+                                <input type="checkbox">
+                                <img class="small-arrow" src="./assests/down_arrow.jpg" alt="">
                                 Document Name
                             </th>
+
                             <th>Status</th>
+
                             <th>Last Modified</th>
+
                             <th></th>
+
+                            <th></th>
+
                         </tr>
                     </thead>
 
-                    <tbody>
-                        <tr>
-                            <td>
-                                <input type="checkbox" />
-                                <b>Title of Document Goes Here</b>
-                            </td>
-                            <td><span class="status sign">Needs Signing</span></td>
-                            <td>10/22/2024<br />2:01 pm</td>
-                            <td><button class="btn">Sign now</button></td>
-                        </tr>
+
+                    <tbody class="table-data">
 
                         <tr>
+
                             <td>
-                                <input type="checkbox" />
+                                <input type="checkbox">
                                 <b>Title of Document Goes Here</b>
                             </td>
+
                             <td>
-                                <span class="status pending">Pending</span>
-                                <br />
-                                <p>Waiting for <i class="pending-info">1 person</i></p>
+                                <span class="status sign">
+                                    Needs Signing
+                                </span>
                             </td>
-                            <td>10/22/2024<br />2:01 pm</td>
-                            <td><button class="btn">Preview</button></td>
+
+                            <td>
+                                10/22/2024<br>
+                                2:01 pm
+                            </td>
+
+                            <td>
+                                <button class="btn">
+                                    Sign now
+                                </button>
+                            </td>
+
+                            <td>
+                                <img class="dots" src="./assests/vertical_dots.jpg" alt="More options">
+                            </td>
+
                         </tr>
 
+
                         <tr>
+
                             <td>
-                                <input type="checkbox" />
+                                <input type="checkbox">
                                 <b>Title of Document Goes Here</b>
                             </td>
-                            <td><span class="status complete">Completed</span></td>
-                            <td>10/22/2024<br />2:01 pm</td>
-                            <td><button class="btn">Download PDF</button></td>
-                        </tr>
-                        <tr>
+
                             <td>
-                                <input type="checkbox" />
+                                <span class="status pending">
+                                    Pending
+                                </span>
+
+                                <p class="pending-info">
+                                    Waiting for <i style="color:#436D7C">1 person</i>
+                                </p>
+                            </td>
+
+                            <td>
+                                10/22/2024<br>
+                                2:01 pm
+                            </td>
+
+                            <td>
+                                <button class="btn">
+                                    Preview
+                                </button>
+                            </td>
+
+                            <td>
+                                <img class="dots" src="./assests/vertical_dots.jpg" alt="More options">
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <input type="checkbox">
                                 <b>Title of Document Goes Here</b>
                             </td>
-                            <td><span class="status complete">Completed</span></td>
-                            <td>10/22/2024<br />2:01 pm</td>
-                            <td><button class="btn">Download PDF</button></td>
-                        </tr>
-                        <tr>
+
                             <td>
-                                <input type="checkbox" />
+                                <span class="status pending">
+                                    Pending
+                                </span>
+                                 <p class="pending-info" >
+                                    Waiting for <i style="color:#436D7C">1 person</i>
+                                </p>
+                            </td>
+
+                            <td>
+                                10/22/2024<br>
+                                2:01 pm
+                            </td>
+
+                            <td>
+                                <button class="btn">
+                                    Download PDF
+                                </button>
+                            </td>
+
+                            <td>
+                                <img class="dots" src="./assests/vertical_dots.jpg" alt="More options">
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <input type="checkbox">
                                 <b>Title of Document Goes Here</b>
                             </td>
-                            <td><span class="status complete">Completed</span></td>
-                            <td>10/22/2024<br />2:01 pm</td>
-                            <td><button class="btn">Download PDF</button></td>
-                        </tr>
-                        <tr>
+
                             <td>
-                                <input type="checkbox" />
+                                <span class="status complete">
+                                    Completed
+                                </span>
+                            </td>
+
+                            <td>
+                                10/22/2024<br>
+                                2:01 pm
+                            </td>
+
+                            <td>
+                                <button class="btn">
+                                    Download PDF
+                                </button>
+                            </td>
+
+                            <td>
+                                <img class="dots" src="./assests/vertical_dots.jpg" alt="More options">
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <input type="checkbox">
                                 <b>Title of Document Goes Here</b>
                             </td>
-                            <td><span class="status complete">Completed</span></td>
-                            <td>10/22/2024<br />2:01 pm</td>
-                            <td><button class="btn">Download PDF</button></td>
+
+                            <td>
+                                <span class="status complete">
+                                    Completed
+                                </span>
+                            </td>
+
+                            <td>
+                                10/22/2024<br>
+                                2:01 pm
+                            </td>
+
+                            <td>
+                                <button class="btn">
+                                    Download PDF
+                                </button>
+                            </td>
+
+                            <td>
+                                <img class="dots" src="./assests/vertical_dots.jpg" alt="More options">
+                            </td>
+
                         </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <input type="checkbox">
+                                <b>Title of Document Goes Here</b>
+                            </td>
+
+                            <td>
+                                <span class="status complete">
+                                    Completed
+                                </span>
+                            </td>
+
+                            <td>
+                                10/22/2024<br>
+                                2:01 pm
+                            </td>
+
+                            <td>
+                                <button class="btn">
+                                    Download PDF
+                                </button>
+                            </td>
+
+                            <td>
+                                <img class="dots" src="./assests/vertical_dots.jpg" alt="More options">
+                            </td>
+
+                        </tr>
+
                     </tbody>
+
                 </table>
-            </main>
-        </div>
-    </body>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+
 </html>
+
