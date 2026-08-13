@@ -5,69 +5,73 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Documents</title>
     <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
   </head>
 
   <body>
     <div class="dashboard">
       <aside class="sidebar">
         <div>
-          <h1 class="logo">
-            <img src="./assests/neptune_logo.jpg" alt="Neptune Logo" />
-          </h1>
+          <div class="logo">
+            <img src="./assets/neptune_logo.jpg" alt="Neptune Logo" />
+          </div>
 
           <div class="profile">
             <div class="avatar">
-              <img src="./assests/logo.png" alt="User Avatar" />
+              <img src="./assets/logo.png" alt="User Avatar" />
             </div>
 
             <span class="profile-info">
-              <b style="color: #000; font-size: 15px">Jessica Thompson</b>
-              <small style="font-size: 10px">Primary User</small>
+              <b class="profile-name">Jessica Thompson</b>
+              <small class="profile-role">Primary User</small>
             </span>
 
             <img
               class="arrow"
-              src="./assests/down_arrow.jpg"
+              src="./assets/down_arrow.svg"
               alt="Open profile menu"
             />
           </div>
 
           <nav>
             <a href="#">
-              <img src="./assests/home.png" alt="" />
+              <img src="./assets/home.svg" alt="" />
               Home
             </a>
 
             <a href="#" class="active">
-              <img src="./assests/file.svg" alt="" />
+              <img src="./assets/file.svg" alt="" />
               Documents
             </a>
 
             <a href="#">
-              <img src="./assests/message.png" alt="" />
+              <img src="./assets/message.svg" alt="" />
               Chat with Neptune
             </a>
 
             <a href="#">
-              <img src="./assests/help.jpg" alt="" />
+              <img src="./assets/help.svg" alt="" />
               Help
             </a>
 
             <a href="#">
-              <img src="./assests/settings.jpg" alt="" />
+              <img src="./assets/settings.svg" alt="" />
               Settings
             </a>
           </nav>
         </div>
 
         <div class="help-box">
-          <h2>
-            <img src="./assests/phone.jpg" alt="Contact support" />
-          </h2>
+          <img src="./assets/phone.svg" alt="Contact support" />
 
-          <h3>Having trouble?</h3>
+          <h3 id="call">Having trouble?</h3>
 
-          <p>
+          <p id="help-text">
             Feel free to contact us and we will always help you through the
             process.
           </p>
@@ -78,239 +82,233 @@
 
       <main class="content">
         <div class="document">
-          <span
-            ><a
-              class="document-home-link"
-              href="https://algomaster.io/learn/system-design/top-30-system-design-concepts"
-              >Home</a
-            ></span
-          >
+          <span><a class="document-home-link" href="#">Home</a></span>
           <span class="breadcrumb-arrow">
-            <img src="./assests/arrow.svg" alt="" />
+            <img src="./assets/arrow.svg" alt="" />
           </span>
-          <span
-            ><a
-              class="documents-link"
-              href="https://algomaster.io/learn/system-design/top-30-system-design-concepts"
-              >Documents</a
-            ></span
-          >
+          <span><a class="documents-link" href="#">Documents</a></span>
         </div>
 
         <div class="top">
-          <h1
-            style="
-              font-family: &quot;Zin Display&quot;;
-              color: black;
-              font-weight: 80;
-            "
-          >
-            My Documents
-          </h1>
+          <h1 class="page-title">My Documents</h1>
           <div class="search-box">
-            <input type="text" placeholder="Search documents" />
+            <input
+              class="search-input"
+              type="text"
+              placeholder="Search documents"
+            />
 
-            <img src="./assests/search_icon.jpg" alt="Search" />
+            <img src="./assets/search_icon.svg" alt="Search" />
           </div>
         </div>
 
         <div class="table-container">
           <table class="document-table">
+            <colgroup>
+              <col class="col-document" />
+              <col class="col-status" />
+              <col class="col-modified" />
+              <col class="col-actions" />
+            </colgroup>
             <thead>
               <tr>
-                <th>
-                  <input type="checkbox" />
-                  <img
-                    class="small-arrow"
-                    src="./assests/down_arrow.jpg"
-                    alt=""
-                  />
-                  Document Name
+                <th class="document-name">
+                  <span class="cell-flex">
+                    <input type="checkbox" />
+                    <img
+                      class="small-arrow"
+                      src="./assets/down_arrow.svg"
+                      alt=""
+                    />Document Name
+                  </span>
                 </th>
 
                 <th>Status</th>
 
-                <th>Last Modified</th>
+                <th class="last-modified">Last Modified</th>
 
-                <th></th>
-
-                <th></th>
+                <th class="actions"></th>
               </tr>
             </thead>
 
             <tbody class="table-data">
               <tr>
                 <td>
-                  <input type="checkbox" />
-                  <b>Title of Document Goes Here</b>
+                  <span class="cell-flex">
+                    <input type="checkbox" />
+                    <span class="icon-spacer"></span>
+                    <b class="document-name">Title of Document Goes Here</b>
+                  </span>
                 </td>
 
                 <td>
                   <span class="status sign"> Needs Signing </span>
                 </td>
 
-                <td>
-                  10/22/2024<br />
-                  2:01 pm
+                <td class="modified-date">
+                  <span>10/22/2024</span>
+                  <span>2:01 pm</span>
                 </td>
-
                 <td>
-                  <button class="btn">Sign now</button>
-                </td>
-
-                <td>
-                  <img
-                    class="dots"
-                    src="./assests/vertical_dots.jpg"
-                    alt="More options"
-                  />
+                  <span class="action-buttons">
+                    <button class="btn">Sign now</button>
+                    <img
+                      class="dots"
+                      src="./assets/vertical_dots.svg"
+                      alt="More options"
+                    />
+                  </span>
                 </td>
               </tr>
 
               <tr>
                 <td>
-                  <input type="checkbox" />
-                  <b>Title of Document Goes Here</b>
+                  <span class="cell-flex">
+                    <input type="checkbox" />
+                    <span class="icon-spacer"></span>
+                    <b class="document-name">Title of Document Goes Here</b>
+                  </span>
                 </td>
 
                 <td>
                   <span class="status pending"> Pending </span>
 
                   <p class="pending-info">
-                    Waiting for <i style="color: #436d7c">1 person</i>
+                    Waiting for <i class="waiting-person">1 person</i>
                   </p>
                 </td>
 
-                <td>
-                  10/22/2024<br />
-                  2:01 pm
+                <td class="modified-date">
+                  <span>10/22/2024</span>
+                  <span>2:01 pm</span>
                 </td>
-
                 <td>
-                  <button class="btn">Preview</button>
-                </td>
-
-                <td>
-                  <img
-                    class="dots"
-                    src="./assests/vertical_dots.jpg"
-                    alt="More options"
-                  />
+                  <span class="action-buttons">
+                    <button class="btn">Preview</button>
+                    <img
+                      class="dots"
+                      src="./assets/vertical_dots.svg"
+                      alt="More options"
+                    />
+                  </span>
                 </td>
               </tr>
 
               <tr>
                 <td>
-                  <input type="checkbox" />
-                  <b>Title of Document Goes Here</b>
+                  <span class="cell-flex">
+                    <input type="checkbox" />
+                    <span class="icon-spacer"></span>
+                    <b class="document-name">Title of Document Goes Here</b>
+                  </span>
                 </td>
 
                 <td>
                   <span class="status pending"> Pending </span>
                   <p class="pending-info">
-                    Waiting for <i style="color: #436d7c">1 person</i>
+                    Waiting for <i class="waiting-person">1 person</i>
                   </p>
                 </td>
 
-                <td>
-                  10/22/2024<br />
-                  2:01 pm
+                <td class="modified-date">
+                  <span>10/22/2024</span>
+                  <span>2:01 pm</span>
                 </td>
-
                 <td>
-                  <button class="btn">Download PDF</button>
-                </td>
-
-                <td>
-                  <img
-                    class="dots"
-                    src="./assests/vertical_dots.jpg"
-                    alt="More options"
-                  />
+                  <span class="action-buttons">
+                    <button class="btn">Preview</button>
+                    <img
+                      class="dots"
+                      src="./assets/vertical_dots.svg"
+                      alt="More options"
+                    />
+                  </span>
                 </td>
               </tr>
 
               <tr>
                 <td>
-                  <input type="checkbox" />
-                  <b>Title of Document Goes Here</b>
+                  <span class="cell-flex">
+                    <input type="checkbox" />
+                    <span class="icon-spacer"></span>
+                    <b class="document-name">Title of Document Goes Here</b>
+                  </span>
+                </td>
+                <td>
+                  <span class="status complete"> Completed </span>
+                </td>
+
+                <td class="modified-date">
+                  <span>10/22/2024</span>
+                  <span>2:01 pm</span>
+                </td>
+                <td>
+                  <span class="action-buttons">
+                    <button class="btn">Download PDF</button>
+                    <img
+                      class="dots"
+                      src="./assets/vertical_dots.svg"
+                      alt="More options"
+                    />
+                  </span>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <span class="cell-flex">
+                    <input type="checkbox" />
+                    <span class="icon-spacer"></span>
+                    <b class="document-name">Title of Document Goes Here</b>
+                  </span>
                 </td>
 
                 <td>
                   <span class="status complete"> Completed </span>
                 </td>
 
-                <td>
-                  10/22/2024<br />
-                  2:01 pm
+                <td class="modified-date">
+                  <span>10/22/2024</span>
+                  <span>2:01 pm</span>
                 </td>
-
                 <td>
-                  <button class="btn">Download PDF</button>
-                </td>
-
-                <td>
-                  <img
-                    class="dots"
-                    src="./assests/vertical_dots.jpg"
-                    alt="More options"
-                  />
+                  <span class="action-buttons">
+                    <button class="btn">Download PDF</button>
+                    <img
+                      class="dots"
+                      src="./assets/vertical_dots.svg"
+                      alt="More options"
+                    />
+                  </span>
                 </td>
               </tr>
 
               <tr>
                 <td>
-                  <input type="checkbox" />
-                  <b>Title of Document Goes Here</b>
+                  <span class="cell-flex">
+                    <input type="checkbox" />
+                    <span class="icon-spacer"></span>
+                    <b class="document-name">Title of Document Goes Here</b>
+                  </span>
                 </td>
 
                 <td>
                   <span class="status complete"> Completed </span>
                 </td>
 
-                <td>
-                  10/22/2024<br />
-                  2:01 pm
+                <td class="modified-date">
+                  <span>10/22/2024</span>
+                  <span>2:01 pm</span>
                 </td>
-
                 <td>
-                  <button class="btn">Download PDF</button>
-                </td>
-
-                <td>
-                  <img
-                    class="dots"
-                    src="./assests/vertical_dots.jpg"
-                    alt="More options"
-                  />
-                </td>
-              </tr>
-
-              <tr>
-                <td>
-                  <input type="checkbox" />
-                  <b>Title of Document Goes Here</b>
-                </td>
-
-                <td>
-                  <span class="status complete"> Completed </span>
-                </td>
-
-                <td>
-                  10/22/2024<br />
-                  2:01 pm
-                </td>
-
-                <td>
-                  <button class="btn">Download PDF</button>
-                </td>
-
-                <td>
-                  <img
-                    class="dots"
-                    src="./assests/vertical_dots.jpg"
-                    alt="More options"
-                  />
+                  <span class="action-buttons">
+                    <button class="btn">Download PDF</button>
+                    <img
+                      class="dots"
+                      src="./assets/vertical_dots.svg"
+                      alt="More options"
+                    />
+                  </span>
                 </td>
               </tr>
             </tbody>

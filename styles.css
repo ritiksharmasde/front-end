@@ -21,7 +21,7 @@ body {
 }
 
 .sidebar {
-  width: 300px;
+  width: 370px;
   min-height: 100vh;
   flex-shrink: 0;
   background: white;
@@ -92,7 +92,7 @@ nav a.active {
 
 .help-box {
   width: 100%;
-  max-width: 200px;
+  max-width: 100%;
 }
 
 .help-box h2 {
@@ -110,6 +110,8 @@ nav a.active {
 }
 
 .help-box p {
+  width: 100%;
+
   line-height: 1.4;
   color: #777;
 }
@@ -127,7 +129,6 @@ nav a.active {
 
 .content {
   flex: 1;
-  /* width: 100%; */
   min-width: 0;
   padding: 25px 55px;
 }
@@ -190,30 +191,22 @@ nav a.active {
   background: white;
   border: 1px solid #d8d8d9;
   border-radius: 10px;
-  overflow-x: auto;
+  overflow-x: hidden;
 }
 
 .document-table {
   width: 100%;
-
-  min-width: 800px;
-
+  table-layout: fixed;
   border-collapse: collapse;
-
   background: white;
 }
 
 .document-table th,
 .document-table td {
   text-align: left;
-  padding: 16px;
+  padding: 12px 16px;
   border-bottom: 1px solid #ddd;
   vertical-align: middle;
-}
-
-.document-table th {
-  color: #000;
-  font-weight: bold;
 }
 
 .document-table td {
@@ -222,11 +215,6 @@ nav a.active {
 
 .document-table tbody tr:last-child td {
   border-bottom: none;
-}
-
-.document-table th:first-child,
-.document-table td:first-child {
-  min-width: 300px;
 }
 
 .document-table input[type="checkbox"] {
@@ -282,7 +270,7 @@ nav a.active {
 .btn {
   width: 120px;
   height: 36px;
-
+  /* display: flex; */
   background: #ffffff;
   color: #626d82;
   border: 1px solid #b5bdcd;
@@ -294,7 +282,6 @@ nav a.active {
   width: 18px;
   height: 18px;
   object-fit: contain;
-
   cursor: pointer;
 }
 
@@ -354,4 +341,95 @@ nav a.active {
 .documents-link {
   color: #b5bdcd;
   text-decoration: none;
+}
+.action-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.page-title {
+  font-family: "Zin Display";
+  color: black;
+  font-weight: 500;
+  font-size: 33px;
+  line-height: 100%;
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+}
+
+.profile-name {
+  color: #000;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.profile-role {
+  font-size: 10px;
+}
+
+.waiting-person {
+  color: #436d7c;
+}
+
+.icon-spacer {
+  width: 12px;
+  display: inline-block;
+}
+
+.cell-flex {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#call {
+  font-weight: 500;
+  font-size: 24px;
+}
+#help-text {
+  width: 100%;
+  font-weight: 400;
+  font-size: 16px;
+}
+.document-table th {
+  color: #000;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 100%;
+}
+
+.search-box input::placeholder {
+  color: #b5bdcd;
+  opacity: 1;
+}
+.col-document {
+  width: 40%;
+}
+
+.col-status {
+  width: 20%;
+}
+
+.col-modified {
+  width: 15%;
+}
+
+.col-actions {
+  width: 25%;
+}
+.document-table th,
+.document-table td {
+  padding: 16px;
+  border-bottom: 1px solid #ddd;
+  vertical-align: middle;
+}
+.modified-date span {
+  display: block;
+}
+.document-name {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 140%;
 }
